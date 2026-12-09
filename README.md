@@ -1,1 +1,1 @@
-# zadanie3
+Projekt przedstawiający działanie Pull Requestów.
